@@ -1,0 +1,20 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "ezkidtrix.video-player",
+	"name": "video-player",
+	"version": "v1.0.0",
+	"developer": "Ezkidtrix",
+	"description": "",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"resources": {
+		"files": ["resources/acropolis.mpg"]
+	}
+}
